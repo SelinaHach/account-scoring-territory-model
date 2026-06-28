@@ -1,5 +1,3 @@
-# account-scoring-territory-model
-GTM account scoring and territory allocation model built with Python and Excel
 # Account Scoring & Territory Distribution Model
 
 A GTM Sales Operations portfolio project that scores B2B SaaS prospect accounts and assigns them across sales territories based on account fit, buying intent, strategic value, region, and AE capacity.
